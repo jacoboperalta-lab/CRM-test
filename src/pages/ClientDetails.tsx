@@ -10,7 +10,6 @@ import {
     Building2,
     Calendar,
     Briefcase,
-    CheckCircle2,
     Clock,
     Edit,
     DollarSign
